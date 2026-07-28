@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zidental Edu TV</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo-section">
+
+            <img src="assets/logo.png" alt="Logo">
+
+            <div>
+
+                <h2 id="branchName">ZIDENTAL CLINIC</h2>
+
+                <span>Edukasi Kesehatan Gigi</span>
+
+            </div>
+
+        </div>
+
+        <div class="datetime">
+
+            <div id="today">Senin</div>
+
+            <div id="clock">00:00:00</div>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENT -->
+
+    <main>
+
+        <!-- VIDEO -->
+
+        <section class="video-container">
+
+            <iframe id="youtubePlayer"
+                src=""
+                title="YouTube player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+
+            </iframe>
+
+        </section>
+
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="card">
+
+                <div id="cardTitle">
+
+                    Loading...
+
+                </div>
+
+                <div id="cardContent">
+
+                    Mohon tunggu...
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <marquee id="runningText" behavior="scroll" direction="left">
+
+            Selamat Datang di Zidental Clinic
+
+        </marquee>
+
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <script src="config.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
