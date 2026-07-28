@@ -45,7 +45,7 @@ updateClock();
 // =======================
 
 document.getElementById("youtubePlayer").src =
-`https://www.youtube.com/embed/videoseries?list=${data.playlist}&loop=1&playlist=${data.playlist}&controls=0&rel=0&modestbranding=1`;
+`https://www.youtube.com/embed/videoseries?list=${data.playlist}&autoplay=1&loop=1&playlist=${data.playlist}&controls=0&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3&cc_load_policy=0&cc_lang_pref=id&fs=0&disablekb=1`;
 
 // =======================
 // Panel Kanan
