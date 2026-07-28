@@ -2,24 +2,29 @@
 <html lang="id">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Zidental Edu TV</title>
 
     <link rel="stylesheet" href="style.css">
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
+
 </head>
 
 <body>
 
-    <!-- HEADER -->
+    <!-- ================= HEADER ================= -->
+
     <header>
 
         <div class="logo-section">
 
-            <img src="assets/logo.png" alt="Logo">
+            <img src="assets/logo.png" alt="Zidental Logo">
 
             <div>
 
@@ -41,8 +46,7 @@
 
     </header>
 
-
-    <!-- CONTENT -->
+    <!-- ================= MAIN ================= -->
 
     <main>
 
@@ -50,18 +54,16 @@
 
         <section class="video-container">
 
-            <iframe id="youtubePlayer"
+            <iframe
+                id="youtubePlayer"
                 src=""
-                title="YouTube player"
+                title="Zidental Edu TV"
                 frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-
+                allow="autoplay; encrypted-media"
+                referrerpolicy="strict-origin-when-cross-origin">
             </iframe>
 
         </section>
-
-
 
         <!-- SIDEBAR -->
 
@@ -87,23 +89,31 @@
 
     </main>
 
-
-
-    <!-- FOOTER -->
+    <!-- ================= FOOTER ================= -->
 
     <footer>
 
-        <marquee id="runningText" behavior="scroll" direction="left">
+        <div class="ticker">
 
-            Selamat Datang di Zidental Clinic
+            <div class="ticker-text" id="runningText">
 
-        </marquee>
+                Selamat Datang di Zidental Clinic
+
+            </div>
+
+        </div>
 
     </footer>
 
+    <!-- ================= LIBRARY ================= -->
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
+    <!-- ================= CONFIG ================= -->
+
     <script src="config.js"></script>
+
+    <!-- ================= SCRIPT ================= -->
 
     <script src="script.js"></script>
 
