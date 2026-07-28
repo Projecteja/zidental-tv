@@ -1,203 +1,428 @@
+/* ==========================================
+   RESET
+========================================== */
+
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
 }
 
+html,
+body{
+    width:100%;
+    height:100%;
+}
+
 body{
     font-family:'Poppins',sans-serif;
     background:#eef5fb;
     overflow:hidden;
-    width:100vw;
-    height:100vh;
+
+    display:grid;
+    grid-template-rows:70px 1fr 42px;
 }
 
-/* ================= HEADER ================= */
+/* ==========================================
+   HEADER
+========================================== */
 
 header{
-    height:70px;
-    background:#fff;
+
     display:flex;
     justify-content:space-between;
     align-items:center;
-    padding:0 25px;
-    box-shadow:0 3px 12px rgba(0,0,0,.08);
+
+    padding:0 24px;
+
+    background:#fff;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
     z-index:10;
+
 }
 
 .logo-section{
+
     display:flex;
     align-items:center;
     gap:14px;
+
 }
 
 .logo-section img{
+
     width:48px;
+    height:48px;
+    object-fit:contain;
+
 }
 
 .logo-section h2{
-    color:#0078D7;
+
     font-size:22px;
+    color:#0078D7;
     font-weight:700;
+
 }
 
 .logo-section span{
-    color:#666;
+
     font-size:13px;
+    color:#666;
+
 }
 
 .datetime{
+
     text-align:right;
+
 }
 
 #today{
+
     font-size:14px;
     color:#666;
+
 }
 
 #clock{
+
+    margin-top:2px;
+
     font-size:28px;
+
     font-weight:bold;
+
     color:#0078D7;
+
 }
 
-/* ================= MAIN ================= */
+/* ==========================================
+   MAIN
+========================================== */
 
 main{
-    height:calc(100vh - 110px);
+
     display:grid;
-    grid-template-columns:3fr 1fr;
-    gap:12px;
-    padding:12px;
+
+    grid-template-columns:3fr 360px;
+
+    gap:14px;
+
+    padding:14px;
+
+    overflow:hidden;
+
 }
 
-/* ================= VIDEO ================= */
+/* ==========================================
+   VIDEO
+========================================== */
 
 .video-container{
+
+    width:100%;
+    height:100%;
+
     background:#000;
+
     border-radius:18px;
+
     overflow:hidden;
-    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
 }
 
 .video-container iframe{
+
     width:100%;
     height:100%;
-    border:none;
+
+    border:0;
+
+    display:block;
+
 }
 
-/* ================= SIDEBAR ================= */
+/* ==========================================
+   SIDEBAR
+========================================== */
 
 .sidebar{
-    display:flex;
+
+    width:100%;
+    height:100%;
+
 }
 
 .card{
-    background:#fff;
-    border-radius:18px;
+
     width:100%;
-    padding:24px;
+    height:100%;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:22px;
+
     display:flex;
+
     flex-direction:column;
-    box-shadow:0 5px 20px rgba(0,0,0,.08);
-    overflow:hidden;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
 }
+
+/* ==========================================
+   TITLE
+========================================== */
 
 #cardTitle{
-    color:#0078D7;
-    font-size:28px;
-    font-weight:700;
+
     text-align:center;
-    margin-bottom:20px;
+
+    color:#0078D7;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
     flex-shrink:0;
+
 }
+
+/* ==========================================
+   CONTENT
+========================================== */
 
 #cardContent{
+
     flex:1;
+
     display:flex;
-    justify-content:center;
-    align-items:center;
+
     flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
     text-align:center;
-    font-size:20px;
-    line-height:1.6;
+
     color:#333;
-    min-height:380px;
+
+    font-size:20px;
+
+    line-height:1.6;
+
+    overflow:hidden;
+
 }
 
-/* QR CODE */
+/* ==========================================
+   PROMO
+========================================== */
+
+#cardContent p{
+
+    margin-bottom:18px;
+
+}
+
+/* ==========================================
+   QR
+========================================== */
 
 #qrCode{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
     margin-bottom:20px;
+
 }
 
-/* ================= FOOTER ================= */
+#qrCode canvas{
+
+    border-radius:10px;
+
+}
+
+/* ==========================================
+   EDUCATION
+========================================== */
+
+.education-title{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    color:#0078D7;
+
+    margin-bottom:22px;
+
+}
+
+.education-content{
+
+    font-size:22px;
+
+    line-height:1.6;
+
+    margin-bottom:28px;
+
+}
+
+.education-solution{
+
+    color:#2E7D32;
+
+    font-weight:bold;
+
+    font-size:22px;
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
 
 footer{
-    height:40px;
+
+    position:relative;
+
     background:#0078D7;
+
     color:#fff;
-    display:flex;
-    align-items:center;
+
     overflow:hidden;
+
+    display:flex;
+
+    align-items:center;
+
 }
 
+/* ==========================================
+   RUNNING TEXT
+========================================== */
+
 .ticker{
+
     width:100%;
+
     overflow:hidden;
-    position:relative;
+
 }
 
 .ticker-text{
-    position:absolute;
+
+    display:inline-block;
+
     white-space:nowrap;
+
+    padding-left:100%;
+
+    line-height:42px;
+
     font-size:16px;
+
     font-weight:600;
-    line-height:40px;
-    will-change:transform;
-    animation:ticker 35s linear infinite;
+
+    animation:ticker 40s linear infinite;
+
 }
 
 @keyframes ticker{
 
-    from{
-        transform:translateX(100%);
+    0%{
+
+        transform:translateX(0);
+
     }
 
-    to{
+    100%{
+
         transform:translateX(-100%);
+
     }
 
 }
 
-/* ================= PANEL FADE ================= */
+/* ==========================================
+   FADE
+========================================== */
 
 .fade{
-    animation:fade .5s;
+
+    animation:fade .4s ease;
+
 }
 
 @keyframes fade{
 
     from{
+
         opacity:0;
+
     }
 
     to{
+
         opacity:1;
+
     }
 
 }
 
-/* ================= RESPONSIVE ================= */
+/* ==========================================
+   RESPONSIVE
+========================================== */
 
-@media (max-width:900px){
+@media screen and (max-width:1366px){
 
     main{
+
+        grid-template-columns:3fr 330px;
+
+    }
+
+    #cardTitle{
+
+        font-size:26px;
+
+    }
+
+    #cardContent{
+
+        font-size:18px;
+
+    }
+
+}
+
+@media screen and (max-width:1024px){
+
+    main{
+
         grid-template-columns:1fr;
+
     }
 
     .sidebar{
+
         display:none;
+
     }
 
 }
